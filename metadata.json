@@ -1,0 +1,6 @@
+{
+  "name": "Dreamy Dwellings",
+  "description": "Curated home decor, sculptural planters, botanicals, sacred figurines, and wall art by Urbanloom Commerce Private Limited — where style meets imagination.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
